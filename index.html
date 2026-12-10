@@ -2612,7 +2612,7 @@ function laserDraw(c) {
 /* ---------- Útgáfuvörður: lætur vita ef ný útgáfa hefur verið birt meðan síðan er opin ---------- */
 (function () {
   if (!/^https?:$/.test(location.protocol)) return;
-  const cur = () => (window.__vika6 && window.__vika6.REV) || '';
+  const cur = () => ((window.__vika8 || window.__vika6 || {}).REV) || '';
   let shown = false, busy = false, last = 0;
   const show = () => { if (shown) return; shown = true;
     const d = document.createElement('div'); d.className = 'newver'; d.setAttribute('role', 'alert');
